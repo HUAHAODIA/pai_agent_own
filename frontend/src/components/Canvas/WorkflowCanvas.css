@@ -1,0 +1,8 @@
+.workflow-canvas {
+  flex: 1;
+  height: 100%;
+}
+
+.workflow-canvas .react-flow__node {
+  cursor: pointer;
+}

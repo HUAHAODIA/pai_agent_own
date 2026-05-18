@@ -1,0 +1,56 @@
+.execution-log {
+  border-top: 1px solid #e5e7eb;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  max-height: 200px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 12px;
+  background: #2d2d2d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.log-status {
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.log-status-running { background: #4f86f7; color: #fff; }
+.log-status-completed { background: #10b981; color: #fff; }
+.log-status-failed { background: #ef4444; color: #fff; }
+.log-status-paused { background: #f59e0b; color: #000; }
+
+.log-body {
+  overflow-y: auto;
+  flex: 1;
+  padding: 4px 0;
+}
+
+.log-entry {
+  padding: 2px 12px;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.log-info { color: #9cdcfe; }
+.log-warn { color: #f59e0b; }
+.log-error { color: #ef4444; }
+
+.log-time {
+  color: #6a9955;
+  margin-right: 8px;
+}
+
+.log-node {
+  color: #569cd6;
+  margin-right: 8px;
+}
